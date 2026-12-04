@@ -1,0 +1,44 @@
+{
+ "id": "w005",
+ "repo": "reikihi",
+ "repository": "https://github.com/boku-kai/reikihi",
+ "title": "礼器碑",
+ "writer": "",
+ "script": "隷書",
+ "era": "後漢",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%89_%E4%BD%9A%E5%90%8D_%E7%A4%BC%E5%99%A8%E7%A2%91_0.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E6%B1%89_%E4%BD%9A%E5%90%8D_%E7%A4%BC%E5%99%A8%E7%A2%91_0.jpg",
+   "width": 2874,
+   "height": 2417,
+   "license": "Public domain",
+   "artist": "不详",
+   "credit": "http://g2.ltfc.net/view/SUHA/608a61b1aa7c385c8d9446ae",
+   "description": "​汉礼器碑（四面）拓本。",
+   "date": "0156"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%BC%A2%E7%A6%AE%E5%99%A8%E7%A2%91%E5%A2%A8%E6%8B%93-%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2%E9%A4%A8%E8%97%8F.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E6%BC%A2%E7%A6%AE%E5%99%A8%E7%A2%91%E5%A2%A8%E6%8B%93-%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2%E9%A4%A8%E8%97%8F.jpg",
+   "width": 800,
+   "height": 1196,
+   "license": "Public domain",
+   "artist": "國立故宮博物院",
+   "credit": "國立故宮博物院",
+   "description": "​漢禮器碑墨拓本 軸，現收藏於台灣台北市國立故宮博物院",
+   "date": "2017-07-11 16:57:18"
+  }
+ ],
+ "books": []
+}
